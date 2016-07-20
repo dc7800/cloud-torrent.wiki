@@ -8,11 +8,11 @@ Move the binary to /usr/local/bin/cloud-torrent
 
 ### systemd
 
-1. Create a new service file:
+2. Create a new service file:
 
- `/usr/lib/systemd/system/cloud-torrent.service`
+> /usr/lib/systemd/system/cloud-torrent.service
 
-`[Unit]
+> [Unit]
 Description=cloud-torrent
 
 [Service]
@@ -22,7 +22,7 @@ Restart=always
 RestartSec=3
 
 [Install]
-WantedBy=multi-user.target`
+WantedBy=multi-user.target
 
 2. Enable the service
 
