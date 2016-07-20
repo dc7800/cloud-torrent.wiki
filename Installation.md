@@ -10,10 +10,10 @@ Move the binary to /usr/local/bin/cloud-torrent
 
 2. Create a new service file:
 
-> /usr/lib/systemd/system/cloud-torrent.service
+/usr/lib/systemd/system/cloud-torrent.service
 
 
-> [Unit]
+[Unit]
 Description=cloud-torrent
 
 [Service]
