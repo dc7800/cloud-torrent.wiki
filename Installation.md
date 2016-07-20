@@ -12,6 +12,8 @@ Move the binary to /usr/local/bin/cloud-torrent
 
 /usr/lib/systemd/system/cloud-torrent.service
 
+***
+
 
 [Unit]
 Description=cloud-torrent
@@ -36,3 +38,8 @@ systemctl start cloud-torrent
 * Confirm the service is running
 
 systemctl status cloud-torrent`
+***
+
+***
+
+***
