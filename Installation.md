@@ -10,19 +10,19 @@ Move the binary to /usr/local/bin/cloud-torrent
 
 1. Create a new service file:
 
-/usr/lib/systemd/system/cloud-torrent.service
+> /usr/lib/systemd/system/cloud-torrent.service
 
 `[Unit]
 Description=cloud-torrent
 
-[Service]
-WorkingDirectory=/root/
-ExecStart=/usr/local/bin/cloud-torrent --port 8080 --config-path /root/cloud-torrent.json --title "Cloud Torrent" --log --auth "user:password"
-Restart=always
-RestartSec=3
+> [Service]
+> WorkingDirectory=/root/
+> ExecStart=/usr/local/bin/cloud-torrent --port 8080 --config-path /root/cloud-torrent.json --title "Cloud Torrent" --log --auth "user:password"
+> Restart=always
+> RestartSec=3
 
-[Install]
-WantedBy=multi-user.target
+> [Install]
+> WantedBy=multi-user.target
 
 2. Enable the service
 
