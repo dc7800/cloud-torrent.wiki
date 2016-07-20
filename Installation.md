@@ -24,14 +24,14 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 
-Enable the service
+2. Enable the service
 
 systemctl enable cloud-torrent
 
-Start the service
+* Start the service
 
 systemctl start cloud-torrent
 
-Confirm the service is running
+* Confirm the service is running
 
 systemctl status cloud-torrent`
